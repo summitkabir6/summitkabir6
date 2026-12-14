@@ -1,6 +1,6 @@
 # Hey, I'm Summit!
 
-**Systems Engineer @ GYM ARMY · Founding Engineer @ LockedIn**
+**Systems Engineer @ [GYM ARMY](https://gymarmy.com) · Founding Engineer @ [LockedIn](https://gymarmy.app)**
 
 I build across hardware, software and product. I've shipped a pose-detection fitness app to the App Store and Google Play (1,200+ users), tuned motor controllers for a full-body exoskeleton, designed the guidance, navigation and control (GNC) for a rocket that reached 19,774 ft at Mach 1.39 and placed 6th at Canada Launch 2024, and scaled a DTC fitness brand to 10,000 customers.
 
@@ -81,7 +81,7 @@ Looking for **Winter 2027 co-ops** in mechatronics, product engineering or produ
 
 ## Highlights
 
-- **LockedIn:** React Native pose-detection workout app on the App Store and Google Play, 1,200+ users
+- **[LockedIn](https://gymarmy.app):** React Native pose-detection workout app on the App Store and Google Play, 1,200+ users
 - **[NewTron](https://github.com/summitkabir6/newtron):** EEG + eye-tracking pipeline that models cognitive workload, 2nd place at CITECH 2026
 - **EXOTU:** BLDC motor and gearbox specs plus torque-controller tuning for a full-body exoskeleton
 - **[Rev-Ops](https://github.com/summitkabir6/Rev-Ops):** reconciliation and automated weekly reporting across Shopify, Klaviyo and PostHog
