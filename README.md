@@ -9,8 +9,6 @@ I build across hardware, software and product. I've:
 - Designed the **guidance, navigation and control (GNC)** for a rocket that reached **19,774 ft at Mach 1.39** and placed **6th at Canada Launch 2024**
 - Tuned **motor controllers** for a **full-body exoskeleton**
 
-Looking for **Winter 2027 co-ops** in mechatronics, product engineering or product.
-
 ---
 
 ## What I do
