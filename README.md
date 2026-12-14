@@ -5,9 +5,9 @@
 I build across hardware, software and product. I've:
 
 - Shipped a **pose-detection fitness app** to the **App Store and Google Play** with **1,200+ users**
-- Tuned **motor controllers** for a **full-body exoskeleton**
-- Designed the **guidance, navigation and control (GNC)** for a rocket that reached **19,774 ft at Mach 1.39** and placed **6th at Canada Launch 2024**
 - Scaled a DTC fitness brand to **10,000 customers**
+- Designed the **guidance, navigation and control (GNC)** for a rocket that reached **19,774 ft at Mach 1.39** and placed **6th at Canada Launch 2024**
+- Tuned **motor controllers** for a **full-body exoskeleton**
 
 Looking for **Winter 2027 co-ops** in mechatronics, product engineering or product.
 
