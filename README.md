@@ -89,12 +89,6 @@ Looking for **Winter 2027 co-ops** in mechatronics, product engineering or produ
 
 ---
 
-## GitHub stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=summitkabir6&theme=dark&hide_border=true)](https://git.io/streak-stats)
-
----
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/summit-kabir-101563290/)
