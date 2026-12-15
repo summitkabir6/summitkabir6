@@ -14,15 +14,14 @@ I build across hardware, software and product. I've:
 ## Fun facts about me
 
 - 🍥 Favourite TV show: **Naruto**
+- 🎮 Favourite video game: **Red Dead Redemption 2**
 - 🐰 I have a pet bunny named **Ino**
-- 🏎️ Dream car: **G82 BMW M4**
 - 🏃 Placed **2nd in Toronto** in the 100m relay back in grade 8
 - 🏋️ I can bench **225 lbs**
-- 🦸‍♀️ I'm friends with **Lilly Singh**, aka Superwoman
 - 🐺 I once got **chased by a pack of coyotes**
+- 🗣️ I speak **English, Bengali, Hindi and Urdu**
 - 🐍 Biggest fear: **snakes**
 - 🍉 Favourite fruit: **watermelon**
-- 🥚 Least favourite food: **raw egg yolk**
 
 ---
 
