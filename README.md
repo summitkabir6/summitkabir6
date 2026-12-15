@@ -1,8 +1,6 @@
 # Hey, I'm Summit!
 
-**Systems Engineer @ [GYM ARMY](https://gymarmy.com)** 
-
-**Founding Engineer @ [LockedIn](https://gymarmy.app)**
+**Systems Engineer @ [GYM ARMY](https://gymarmy.com) | Founding Engineer @ [LockedIn](https://gymarmy.app)**
 
 I build across hardware, software and product. I've:
 
