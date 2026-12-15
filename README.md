@@ -13,11 +13,11 @@ I build across hardware, software and product. I've:
 
 ## What I do
 
-- Build and ship full-stack and mobile apps end to end, from idea to store listing
+- Build and ship full-stack and mobile apps
 - Build computer vision that runs on real people in real time
-- Design and tune hardware: motors, controllers and signal pipelines
 - Build AI agents and automations that save hours every week
 - Run the business side too: GTM, margins and operations
+- Design and tune hardware: motors, controllers and signal pipelines
 
 ## What I'm into
 
@@ -86,9 +86,9 @@ I build across hardware, software and product. I've:
 
 - **[LockedIn](https://gymarmy.app):** React Native pose-detection workout app on the App Store and Google Play, 1,200+ users
 - **[NewTron](https://github.com/summitkabir6/newtron):** EEG + eye-tracking pipeline that models cognitive workload, 2nd place at CITECH 2026
-- **EXOTU:** BLDC motor and gearbox specs plus torque-controller tuning for a full-body exoskeleton
 - **[Rev-Ops](https://github.com/summitkabir6/Rev-Ops):** reconciliation and automated weekly reporting across Shopify, Klaviyo and PostHog
 - **[Prepd](https://github.com/summitkabir6/Prepd):** AI-assisted deposition prep with case-grounded questions and voice answers
+- **EXOTU:** BLDC motor and gearbox specs plus torque-controller tuning for a full-body exoskeleton
 
 ---
 
