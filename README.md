@@ -18,10 +18,7 @@ I build across hardware, software and product. I've:
 - 🐰 I have a pet bunny named **Ino**
 - 🏃 Placed **2nd in Toronto** in the 100m relay back in grade 8
 - 🏋️ I can bench **225 lbs**
-- 🐺 I once got **chased by a pack of coyotes**
-- 🗣️ I speak **English, Bengali, Hindi and Urdu**
 - 🐍 Biggest fear: **snakes**
-- 🍉 Favourite fruit: **watermelon**
 
 ---
 
